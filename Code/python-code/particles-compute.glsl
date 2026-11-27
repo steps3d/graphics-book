@@ -1,7 +1,7 @@
 -- compute
 #version 430
 
-layout( local_size_x = 1000 ) in;
+layout ( local_size_x = 1000 ) in;
 
 uniform float gravity1        = 1000.0;
 uniform vec3  blackHolePos1   = vec3(5,0,0);
